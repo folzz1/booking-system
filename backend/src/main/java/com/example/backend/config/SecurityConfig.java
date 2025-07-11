@@ -36,13 +36,13 @@ public class SecurityConfig {
                                 "/css/**",
                                 "/js/**",
                                 "/images/**",
-                                "/api/users/register",
                                 "/api/users/**"
                         ).permitAll()
                         .requestMatchers("/admin.html","/admin/api/**").hasAuthority("ADMIN")
                         .anyRequest().authenticated()
                 )
                 .formLogin(form -> form
+                        .loginPage("http://localhost:8081/login.html")
                         .loginProcessingUrl("/login")
                         .defaultSuccessUrl("http://localhost:8081/redirect-by-role", true)
                         .failureUrl("http://localhost:8081/login.html")

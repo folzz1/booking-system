@@ -33,13 +33,13 @@ public class UserController {
         return ResponseEntity.ok().build();
     }
 
-    @PostMapping("/register")
-    public User registerUser(@RequestParam String username,
-                             @RequestParam String firstName,
-                             @RequestParam String lastName,
-                             @RequestParam String password) {
-        return userService.createUser(username, firstName, lastName, password);
-    }
+//    @PostMapping("/register")
+//    public User registerUser(@RequestParam String username,
+//                             @RequestParam String firstName,
+//                             @RequestParam String lastName,
+//                             @RequestParam String password) {
+//        return userService.createUser(username, firstName, lastName, password);
+//    }
 
     @GetMapping("/{username}")
     public User getUserByUsername(@PathVariable String username) {

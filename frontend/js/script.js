@@ -191,9 +191,6 @@ function canBookingBeCancelled(booking) {
         currentTime: new Date()
     });
     return true;
-    // const now = new Date();
-    // const startDate = new Date(booking.startTime);
-    // return startDate > now && booking.status === 'Одобрено';
 }
 
 function setupCancelButtonsHandlers() {
